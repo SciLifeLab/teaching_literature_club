@@ -1,0 +1,76 @@
+[project]
+site_name = "Teaching Literature Club"
+repo_url = "https://github.com/SciLifeLab/teaching_literature_club"
+edit_uri = "edit/main/docs/"
+docs_dir = "docs"
+site_dir = "site"
+
+nav = [
+  { "About" = [
+    { "About us" = "README.md" },
+  ] },
+  { "Events" = "events/README.md" },
+  { "FAQ" = [
+    { "Frequently asked questions" = "faq.md" },
+  ] },
+  { "Misc" = [
+    { "Data" = "data.md" },
+    { "Code of conduct" = "code_of_conduct.md" },
+    { "Contributing" = "contributing.md" },
+    { "Reflections" = "reflections.md" },
+  ] },
+  { "Contact us" = "contact_us.md" },
+]
+
+[project.theme]
+variant = "classic"
+logo = "logo/sll_logo_green.png"
+features = [
+  "toc.integrate",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.sections",
+  "navigation.path",
+  "navigation.footer",
+  "search.suggest",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.action.edit",
+  "content.action.view",
+]
+
+[project.theme.font]
+text = "Lato"
+code = "JetBrains Mono"
+
+[project.theme.palette]
+primary = "black"
+
+[project.markdown_extensions.toc]
+toc_depth = 2
+permalink = true
+permalink_title = "Anchor link to this section for reference"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
+[project.markdown_extensions.pymdownx.tasklist]
+custom_checkbox = true
