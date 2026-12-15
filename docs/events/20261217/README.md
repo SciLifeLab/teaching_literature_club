@@ -140,7 +140,7 @@ AI post-score:
 non-AI post-score:
 AI post-score after correction: 4.543103 / 1.065899 = 4.262228
 
-![Only 1.1% increase](kestin_et_al_2025_post_scores_corrected_took_two_tests_without_fluking.svg)
+![Only 1.1% increase](kestin_et_al_2025_post_scores_corrected_took_two_tests_without_flunking.svg)
 
 From this we may conclude that AI is best for learners that flunk tests
 and irrelevant of regular learners.
