@@ -67,7 +67,7 @@ and irrelevant of regular learners.
 
 Here we have Alice and Bob:
 
-Parameter|![Alice](alice.svg)|![Bob](alice.svg)
+Parameter|![Alice](alice.svg)|![Bob](bob.svg)
 ---------|-------------------|-----------------
 Name     |Alice              |Bob
 
@@ -75,7 +75,7 @@ They both did a pre-test. Alice got a grade
 that was a little bit higher, so we assume
 she is a little bit smarter.
 
-Parameter|![Alice](alice.svg)|![Bob](alice.svg)
+Parameter|![Alice](alice.svg)|![Bob](bob.svg)
 ---------|-------------------|-----------------
 Name     |Alice              |Bob
 Pre-score|3.654215           |3.428295
@@ -84,7 +84,7 @@ Smartness|1.065899           |1.0
 They both did a post-test. As expected, Alice got a grade
 that was a little bit higher too.
 
-Parameter |![Alice](alice.svg)|![Bob](alice.svg)
+Parameter |![Alice](alice.svg)|![Bob](bob.svg)
 ----------|-------------------|-----------------
 Name      |Alice              |Bob
 Pre-score |3.654215           |3.428295
@@ -94,7 +94,7 @@ Post-score|4.543103           |4.212209
 To normalize on the smartness, we correct Alice's post-score:
 4.543103 / 1.065899 = 4.262228.
 
-Parameter           |![Alice](alice.svg)|![Bob](alice.svg)
+Parameter           |![Alice](alice.svg)|![Bob](bob.svg)
 --------------------|-------------------|-----------------
 Name                |Alice              |Bob
 Smartness           |1.065899           |1.0
