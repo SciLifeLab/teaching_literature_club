@@ -10,6 +10,96 @@ tags:
 - Lead discussion: Richel Bilderbeek
 - Paper: ...
 
+
+## Discussion
+
+Talk: why I chose this paper
+
+???- question "Answers"
+
+    I attended
+    [a 'Training Clinic' talk about how to avoid AI problems in training](https://docs.google.com/presentation/d/1lC8aLgXzzV-PSEZBcp0HBSbJPdIfD1qDIaO5dG6Qw9g).
+    
+    There was a slide about AI with an incredible effect size,
+    a '2x learning gain'.
+
+    ![The slide in question](slide_from_training_clinic.png)
+
+    I wanted to check if I believed its conclusions.
+
+???- question "Questions I will ask as an easy copy-paste"
+
+    ```text
+    1. What grade on a scale from 1 (worst) to 10 (best)
+       would you give this paper?
+    2. How would you summarize this paper in one line?
+    3. How would you praise the paper?
+    4. How would you criticise the paper?
+    5. Do you believe that we should do what this paper advises?
+    6. How does this paper make us better teachers?
+    ```
+
+What grade on a scale from 1 (worst) to 10 (best) would you give this paper?
+
+???- question "Answers"
+
+    - R: 5
+    - ...
+    - ...
+
+
+How would you summarize this paper in one line?
+
+???- question "Answers"
+
+    - R: AI tutors do little
+
+How would you praise the paper?
+
+???- question "Answers"
+
+    - R: The paper is open access. The data is public. 
+    - ...
+    - ...
+    - ...
+
+How would you criticise the paper?
+
+???- question "Answers"
+
+    - R: the baseline in figure 1 is misleading. Closer inspection
+      shows the effect is weak.
+    - ...
+    - ...
+    - ...
+
+Do you believe that we should do what this paper advises?
+
+???- question "Answers"
+
+    - R: We should consider experimenting with it
+    - ...
+    - ...
+    - ...
+
+
+How does this paper make us better teachers?
+
+???- question "Answers"
+
+    - R: It makes us (even) more confident that we stay relevant.
+    - ...
+    - ...
+    - ...
+
+
+
+
+
+
+
+
+
 ## Misleading
 
 Figure 1 is misleading:
@@ -62,8 +152,49 @@ AI post-score after correction: 4.543103 / 1.065899 = 4.262228
 From this we may conclude that AI is best for learners that flunk tests
 and irrelevant of regular learners.
 
+### Training Clinic calculation as a story
 
-### As a story
+Here we have Alice and Bob:
+
+Parameter|![Alice](alice.svg)|![Bob](bob.svg)
+---------|-------------------|-----------------
+Name     |Alice              |Bob
+
+They both did a pre-test and post-test. 
+
+Parameter |![Alice](alice.svg)|![Bob](bob.svg)
+----------|-------------------|-----------------
+Name      |Alice              |Bob
+Pre-score |3.654215           |3.428295
+Post-score|4.543103           |4.212209
+
+As their pre-score is not significantly different, we use a
+mean pre-score instead:
+
+Parameter     |![Alice](alice.svg)|![Bob](bob.svg)
+--------------|-------------------|-----------------
+Name          |Alice              |Bob
+Pre-score     |3.654215           |3.428295
+Mean pre-score|3.541255           |3.541255
+Post-score    |4.543103           |4.212209
+
+We can calculate the difference between post-score and pre-score:
+
+- Alice: 4.543103 - 3.541255 = 1.001848
+- Bob: 4.212209 - 3.541255 = 0.670954
+
+Parameter     |![Alice](alice.svg)|![Bob](bob.svg)
+--------------|-------------------|-----------------
+Name          |Alice              |Bob
+Pre-score     |3.654215           |3.428295
+Mean pre-score|3.541255           |3.541255
+Post-score    |4.543103           |4.212209
+Difference    |1.001848           |0.670954
+
+How much more did Alice gain: `1.001848 / 0.670954 =` 1.5, which I guess
+is approximately 2.
+
+### Proper calculation as a story
 
 Here we have Alice and Bob:
 
