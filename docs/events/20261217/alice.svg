@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <!-- Alice: Extra Smart Female University Student -->
+  <g id="alice-character">
+    <!-- Top Bun Hair (Back Layer) -->
+    <circle cx="200" cy="72" r="32" fill="#2D1B36" />
+    <rect x="185" y="94" width="30" height="8" rx="4" fill="#F59E0B" /> <!-- Gold Hair Tie -->
+
+    <!-- Legs & Shoes -->
+    <rect x="174" y="340" width="20" height="110" rx="8" fill="#1E293B" />
+    <rect x="206" y="340" width="20" height="110" rx="8" fill="#1E293B" />
+    <path d="M 160 445 L 194 445 C 196 445 197 450 195 455 L 160 455 Z" fill="#0F172A" />
+    <path d="M 206 445 L 240 445 C 242 445 243 450 241 455 L 206 455 Z" fill="#0F172A" />
+
+    <!-- Torso Attire -->
+    <path d="M 165 210 L 235 210 L 245 345 L 155 345 Z" fill="#F8FAFC" />
+    <path d="M 162 220 L 238 220 L 242 342 L 158 342 Z" fill="#881337" />
+    <path d="M 180 220 L 200 260 L 220 220 Z" fill="#F8FAFC" />
+    <path d="M 180 205 L 200 225 L 182 228 Z" fill="#E2E8F0" />
+    <path d="M 220 205 L 200 225 L 218 228 Z" fill="#E2E8F0" />
+    <path d="M 150 215 C 148 250 148 300 150 342 L 180 342 L 172 260 L 200 280 L 185 215 Z" fill="#1E3A8A" />
+    <path d="M 250 215 C 252 250 252 300 250 342 L 220 342 L 228 260 L 200 280 L 215 215 Z" fill="#1E3A8A" />
+
+    <!-- Neck -->
+    <rect x="190" y="185" width="20" height="28" rx="4" fill="#FFD1AC" />
+    <path d="M 190 202 L 210 202 L 210 208 L 190 208 Z" fill="#F3B08A" opacity="0.35" />
+
+    <!-- Head -->
+    <ellipse cx="200" cy="150" rx="42" ry="46" fill="#FFD1AC" />
+
+    <!-- Hair (Full Top Fill + Sleek Side Part) -->
+    <path d="M 157 142 C 148 90 252 90 243 142 Z" fill="#2D1B36" />
+    <path d="M 157 132 C 180 115 220 120 243 126 C 220 112 178 112 157 132 Z" fill="#42284F" />
+
+    <!-- Ears & Pearl Earrings -->
+    <ellipse cx="157" cy="152" rx="6" ry="9" fill="#FFD1AC" />
+    <ellipse cx="243" cy="152" rx="6" ry="9" fill="#FFD1AC" />
+    <circle cx="156" cy="157" r="3" fill="#FFFFFF" />
+    <circle cx="244" cy="157" r="3" fill="#FFFFFF" />
+
+    <!-- Eyebrows -->
+    <path d="M 170 134 Q 182 127 192 134" fill="none" stroke="#2D1B36" stroke-width="3" stroke-linecap="round" />
+    <path d="M 208 134 Q 218 127 230 134" fill="none" stroke="#2D1B36" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Eyes -->
+    <ellipse cx="181" cy="146" rx="5" ry="6.5" fill="#1E293B" />
+    <ellipse cx="219" cy="146" rx="5" ry="6.5" fill="#1E293B" />
+    <circle cx="179.5" cy="144" r="2" fill="#FFFFFF" />
+    <circle cx="217.5" cy="144" r="2" fill="#FFFFFF" />
+
+    <!-- Nose, Cheeks & Confident Smile -->
+    <path d="M 200 148 L 197 155 L 201 156" fill="none" stroke="#E59866" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="172" cy="158" r="5" fill="#FCA5A5" opacity="0.35" />
+    <circle cx="228" cy="158" r="5" fill="#FCA5A5" opacity="0.35" />
+    <path d="M 190 166 Q 200 174 210 166" fill="none" stroke="#9F1239" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Glasses -->
+    <rect x="165" y="136" width="31" height="22" rx="7" fill="none" stroke="#0F172A" stroke-width="3.5" />
+    <rect x="204" y="136" width="31" height="22" rx="7" fill="none" stroke="#0F172A" stroke-width="3.5" />
+    <path d="M 196 144 L 204 144" stroke="#0F172A" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 165 143 L 157 141" stroke="#0F172A" stroke-width="3" />
+    <path d="M 235 143 L 243 141" stroke="#0F172A" stroke-width="3" />
+    <path d="M 169 139 L 181 139 L 173 153 Z" fill="#FFFFFF" opacity="0.25" />
+    <path d="M 208 139 L 220 139 L 212 153 Z" fill="#FFFFFF" opacity="0.25" />
+
+    <!-- Right Arm -->
+    <path d="M 248 222 L 272 265 L 246 310" fill="none" stroke="#1E3A8A" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="244" cy="312" r="8.5" fill="#FFD1AC" />
+
+    <!-- Left Arm & Digital Tablet -->
+    <path d="M 152 222 L 125 280 L 165 300" fill="none" stroke="#1E3A8A" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="167" cy="301" r="9.5" fill="#FFD1AC" />
+
+    <g transform="translate(142, 270) rotate(-10)">
+      <rect x="0" y="0" width="72" height="92" rx="8" fill="#0F172A" stroke="#CBD5E1" stroke-width="2" />
+      <rect x="4" y="4" width="64" height="84" rx="5" fill="#0284C7" />
+      <line x1="12" y1="18" x2="40" y2="18" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+      <line x1="12" y1="28" x2="54" y2="28" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" />
+      <line x1="12" y1="36" x2="38" y2="36" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" />
+      <path d="M 12 72 L 26 56 L 38 64 L 54 42" fill="none" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="54" cy="42" r="3.5" fill="#F59E0B" />
+    </g>
+
+    <!-- Glowing Lightbulb Idea Graphic -->
+    <g transform="translate(262, 58)">
+      <circle cx="0" cy="0" r="15" fill="#FBBF24" />
+      <path d="M -6 9 L 6 9 L 4 15 L -4 15 Z" fill="#64748B" />
+      <path d="M 0 -22 L 0 -17 M 16 -16 L 12 -12 M 22 0 L 17 0 M 16 16 L 12 12" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" />
+      <path d="M -4 -2 Q 0 -8 4 -2" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

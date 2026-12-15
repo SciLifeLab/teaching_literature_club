@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <!-- Bob: Normally Smart Male University Student -->
+  <g id="bob-character">
+    <!-- Red Backpack behind body -->
+    <rect x="135" y="220" width="40" height="110" rx="14" fill="#DC2626" />
+    <path d="M 140 215 C 145 190 170 190 175 215" fill="none" stroke="#991B1B" stroke-width="6" />
+
+    <!-- Legs & Shoes -->
+    <rect x="172" y="340" width="22" height="110" rx="8" fill="#2563EB" />
+    <rect x="206" y="340" width="22" height="110" rx="8" fill="#2563EB" />
+    <line x1="194" y1="340" x2="194" y2="440" stroke="#1D4ED8" stroke-width="2" />
+    <path d="M 155 444 L 194 444 C 196 444 198 449 196 455 L 155 455 Z" fill="#059669" />
+    <rect x="155" y="451" width="41" height="4" fill="#F8FAFC" rx="1" />
+    <path d="M 206 444 L 245 444 C 247 444 249 449 247 455 L 206 455 Z" fill="#059669" />
+    <rect x="206" y="451" width="41" height="4" fill="#F8FAFC" rx="1" />
+
+    <!-- Torso / Hoodie -->
+    <path d="M 175 210 L 225 210 L 225 235 L 175 235 Z" fill="#94A3B8" />
+    <path d="M 152 215 L 248 215 L 252 345 L 148 345 Z" fill="#059669" />
+    <path d="M 168 290 L 232 290 L 238 335 L 162 335 Z" fill="#047857" />
+    <path d="M 188 220 L 186 260" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" />
+    <path d="M 212 220 L 214 265" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round" />
+    <circle cx="186" cy="261" r="2.5" fill="#CBD5E1" />
+    <circle cx="214" cy="266" r="2.5" fill="#CBD5E1" />
+
+    <!-- Backpack Strap -->
+    <path d="M 160 215 C 160 250 152 280 150 320" fill="none" stroke="#DC2626" stroke-width="12" stroke-linecap="round" />
+    <path d="M 160 215 C 160 250 152 280 150 320" fill="none" stroke="#B91C1C" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Neck -->
+    <rect x="190" y="185" width="20" height="30" rx="4" fill="#F3A87B" />
+
+    <!-- Head -->
+    <ellipse cx="200" cy="150" rx="43" ry="46" fill="#F3A87B" />
+
+    <!-- Hair (Textured Layered Casual Style) -->
+    <path d="M 152 145 C 144 90 256 90 248 145 Z" fill="#543310" />
+    <!-- Layered bangs tufts -->
+    <path d="M 154 135 C 170 120 188 122 200 132 C 212 122 230 120 246 135 C 228 116 172 116 154 135 Z" fill="#744210" />
+    <path d="M 172 120 C 185 108 215 108 228 120 C 212 110 188 110 172 120 Z" fill="#3D230A" />
+
+    <!-- Ears -->
+    <ellipse cx="156" cy="152" rx="6.5" ry="9.5" fill="#F3A87B" />
+    <ellipse cx="244" cy="152" rx="6.5" ry="9.5" fill="#F3A87B" />
+
+    <!-- Eyebrows -->
+    <path d="M 170 134 Q 182 130 192 135" fill="none" stroke="#543310" stroke-width="3" stroke-linecap="round" />
+    <path d="M 208 135 Q 218 130 230 134" fill="none" stroke="#543310" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Eyes -->
+    <ellipse cx="181" cy="147" rx="5" ry="6" fill="#1E293B" />
+    <ellipse cx="219" cy="147" rx="5" ry="6" fill="#1E293B" />
+    <circle cx="179.5" cy="145" r="2" fill="#FFFFFF" />
+    <circle cx="217.5" cy="145" r="2" fill="#FFFFFF" />
+
+    <!-- Nose, Freckles & Warm Smile -->
+    <path d="M 200 148 C 196 154 198 157 202 157" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" />
+    <circle cx="174" cy="156" r="1" fill="#B45309" opacity="0.6" />
+    <circle cx="177" cy="158" r="1" fill="#B45309" opacity="0.6" />
+    <circle cx="223" cy="158" r="1" fill="#B45309" opacity="0.6" />
+    <circle cx="226" cy="156" r="1" fill="#B45309" opacity="0.6" />
+    <circle cx="170" cy="159" r="5" fill="#F87171" opacity="0.3" />
+    <circle cx="230" cy="159" r="5" fill="#F87171" opacity="0.3" />
+    <path d="M 186 165 Q 200 178 214 165" fill="none" stroke="#991B1B" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Right Arm -->
+    <path d="M 246 220 L 274 268 L 254 312" fill="none" stroke="#059669" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="254" cy="314" r="8.5" fill="#F3A87B" />
+
+    <!-- Textbook Prop -->
+    <g transform="translate(232, 258) rotate(15)">
+      <rect x="0" y="0" width="46" height="66" rx="4" fill="#2563EB" stroke="#1D4ED8" stroke-width="2" />
+      <rect x="42" y="4" width="8" height="58" fill="#FFFBEB" />
+      <rect x="12" y="15" width="22" height="28" fill="#F1F5F9" rx="2" />
+      <line x1="15" y1="22" x2="29" y2="22" stroke="#1E293B" stroke-width="2" />
+      <line x1="15" y1="28" x2="26" y2="28" stroke="#1E293B" stroke-width="2" />
+      <line x1="15" y1="34" x2="28" y2="34" stroke="#059669" stroke-width="2" />
+    </g>
+
+    <!-- Left Arm -->
+    <path d="M 154 220 L 134 272 L 172 302" fill="none" stroke="#059669" stroke-width="18" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

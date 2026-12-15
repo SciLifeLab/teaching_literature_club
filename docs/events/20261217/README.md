@@ -29,3 +29,42 @@ we see no relevant difference anymore:
 
 ![Skill change per category](skill_change_per_category.png)
 
+
+
+
+
+
+## A 50% learning increase is an oversell
+
+![Kestin et al., 2025 figure 1](kestin_et_al_2025_fig_1.svg)
+
+This may be an oversell:
+
+- The pre-test scores differ: of the learners that did both tests,
+  AI learners had a 8.8% higher pre-score
+
+![Pre-test scores differ](kestin_et_al_2025_pre_scores_took_two_tests.svg)
+
+- The post-test scores differ: only non-AI learners fluked the post-test
+  with a zero or one.
+
+![Only non-AI learners fluked the post-test](kestin_et_al_2025_post_scores_took_two_tests.svg)
+
+However, the effect becomes 1.1% when:
+
+- Selecting for (1) learners that did both test (2) did not fluke any test with
+  a 2.0 or lower
+- Correcting the post-test scores, by reducing these with the advantage
+
+AI prescore: 3.654215
+non-AI prescore 3.428295
+AI advantage: 1.065899
+
+AI post-score: 4.543103
+non-AI post-score: 4.212209
+AI post-score after correction: 4.543103 / 1.065899 = 4.262228
+
+![Only 1.1% increase](kestin_et_al_2025_post_scores_corrected_took_two_tests_without_fluking.svg)
+
+From this we may conclude that AI is best for learners that fluke tests
+and irrelevant of regular learners.
