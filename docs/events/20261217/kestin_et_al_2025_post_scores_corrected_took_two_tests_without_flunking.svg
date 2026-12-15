@@ -63,7 +63,7 @@
 <text x='265.44' y='195.22' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Arimo";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>1</text>
 <text x='191.21' y='207.36' text-anchor='middle' style='font-size: 11.00px; font-family: "Arimo";' textLength='33.66px' lengthAdjust='spacingAndGlyphs'>lect_AI</text>
 <text transform='translate(13.05,103.51) rotate(-90)' text-anchor='middle' style='font-size: 11.00px; font-family: "Arimo";' textLength='53.84px' lengthAdjust='spacingAndGlyphs'>post_score</text>
-<text x='27.91' y='14.56' style='font-size: 13.20px; font-family: "Arimo";' textLength='460.00px' lengthAdjust='spacingAndGlyphs'>Learners that did both tests and fluked neither had same corrected post-scores</text>
+<text x='27.91' y='14.56' style='font-size: 13.20px; font-family: "Arimo";' textLength='460.00px' lengthAdjust='spacingAndGlyphs'>Learners that did both tests and flunked neither had same corrected post-scores</text>
 <text x='354.52' y='221.18' text-anchor='end' style='font-size: 8.80px; font-family: "Arimo";' textLength='212.08px' lengthAdjust='spacingAndGlyphs'>pre-scores are same distributions, according to a t-test</text>
 <text x='354.52' y='230.69' text-anchor='end' style='font-size: 8.80px; font-family: "Arimo";' textLength='55.72px' lengthAdjust='spacingAndGlyphs'>p-value: 0.689</text>
 <text x='354.52' y='240.19' text-anchor='end' style='font-size: 8.80px; font-family: "Arimo";' textLength='166.67px' lengthAdjust='spacingAndGlyphs'>post-score no: 4.212 post-score yes: 4.262</text>
