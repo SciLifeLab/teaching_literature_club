@@ -30,10 +30,6 @@ we see no relevant difference anymore:
 ![Skill change per category](skill_change_per_category.png)
 
 
-
-
-
-
 ## A 50% learning increase is an oversell
 
 ![Kestin et al., 2025 figure 1](kestin_et_al_2025_fig_1.svg)
@@ -57,9 +53,8 @@ However, the effect becomes 1.1% when:
 - Correcting the post-test scores, by reducing these with the advantage
 
 
-
-AI post-score: 
-non-AI post-score: 
+AI post-score:
+non-AI post-score:
 AI post-score after correction: 4.543103 / 1.065899 = 4.262228
 
 ![Only 1.1% increase](kestin_et_al_2025_post_scores_corrected_took_two_tests_without_fluking.svg)
