@@ -93,13 +93,6 @@ How does this paper make us better teachers?
     - ...
 
 
-
-
-
-
-
-
-
 ## Misleading
 
 Figure 1 is misleading:
@@ -193,7 +186,7 @@ Corrected post-score|**4.262228**       |4.212209
 
 And suddenly, both performed equally well when corrected for initial smartness.
 
-The paper does correctly mention a ceiling effect: Alice 
+The paper does correctly mention a ceiling effect: Alice
 her pre-corrected post-score could not be much higher.
 
 ## As a tab
@@ -262,7 +255,7 @@ Parameter|![Alice](alice.svg)|![Bob](bob.svg)
 ---------|-------------------|-----------------
 Name     |Alice              |Bob
 
-They both did a pre-test and post-test. 
+They both did a pre-test and post-test.
 
 Parameter |![Alice](alice.svg)|![Bob](bob.svg)
 ----------|-------------------|-----------------
