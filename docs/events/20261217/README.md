@@ -56,15 +56,55 @@ However, the effect becomes 1.1% when:
   a 2.0 or lower
 - Correcting the post-test scores, by reducing these with the advantage
 
-AI prescore: 3.654215
-non-AI prescore 3.428295
-AI advantage: 1.065899
 
-AI post-score: 4.543103
-non-AI post-score: 4.212209
+
+AI post-score: 
+non-AI post-score: 
 AI post-score after correction: 4.543103 / 1.065899 = 4.262228
 
 ![Only 1.1% increase](kestin_et_al_2025_post_scores_corrected_took_two_tests_without_fluking.svg)
 
 From this we may conclude that AI is best for learners that fluke tests
 and irrelevant of regular learners.
+
+
+### As a story
+
+Here we have Alice and Bob:
+
+Parameter|![Alice](alice.svg)|![Bob](alice.svg)
+---------|-------------------|-----------------
+Name     |Alice              |Bob
+
+They both did a pre-test. Alice got a grade
+that was a little bit higher, so we assume
+she is a little bit smarter.
+
+Parameter|![Alice](alice.svg)|![Bob](alice.svg)
+---------|-------------------|-----------------
+Name     |Alice              |Bob
+Prescore |3.654215           |3.428295
+Smartness|1.065899           |1.0
+
+They both did a post-test. As expected, Alice got a grade
+that was a little bit higher too.
+
+Parameter |![Alice](alice.svg)|![Bob](alice.svg)
+----------|-------------------|-----------------
+Name      |Alice              |Bob
+Pre-score |3.654215           |3.428295
+Smartness |1.065899           |1.0
+Post-score|4.543103           |4.212209
+
+To normalize on the smartness, we correct Alice's post-score:
+4.543103 / 1.065899 = 4.262228.
+
+Parameter           |![Alice](alice.svg)|![Bob](alice.svg)
+--------------------|-------------------|-----------------
+Name                |Alice              |Bob
+Smartness           |1.065899           |1.0
+Pre-score           |3.654215           |3.428295
+Post-score          |4.543103           |4.212209
+Corrected post-score|**4.262228**       |4.212209
+
+And suddenly, both performed equally well when corrected for initial smartness.
