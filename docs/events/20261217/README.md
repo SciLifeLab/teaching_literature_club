@@ -152,49 +152,7 @@ AI post-score after correction: 4.543103 / 1.065899 = 4.262228
 From this we may conclude that AI is best for learners that flunk tests
 and irrelevant of regular learners.
 
-### Training Clinic calculation as a story
-
-Here we have Alice and Bob:
-
-Parameter|![Alice](alice.svg)|![Bob](bob.svg)
----------|-------------------|-----------------
-Name     |Alice              |Bob
-
-They both did a pre-test and post-test. 
-
-Parameter |![Alice](alice.svg)|![Bob](bob.svg)
-----------|-------------------|-----------------
-Name      |Alice              |Bob
-Pre-score |3.654215           |3.428295
-Post-score|4.543103           |4.212209
-
-As their pre-score is not significantly different, we use a
-mean pre-score instead:
-
-Parameter     |![Alice](alice.svg)|![Bob](bob.svg)
---------------|-------------------|-----------------
-Name          |Alice              |Bob
-Pre-score     |3.654215           |3.428295
-Mean pre-score|3.541255           |3.541255
-Post-score    |4.543103           |4.212209
-
-We can calculate the difference between post-score and pre-score:
-
-- Alice: 4.543103 - 3.541255 = 1.001848
-- Bob: 4.212209 - 3.541255 = 0.670954
-
-Parameter     |![Alice](alice.svg)|![Bob](bob.svg)
---------------|-------------------|-----------------
-Name          |Alice              |Bob
-Pre-score     |3.654215           |3.428295
-Mean pre-score|3.541255           |3.541255
-Post-score    |4.543103           |4.212209
-Difference    |1.001848           |0.670954
-
-How much more did Alice gain: `1.001848 / 0.670954 =` 1.5, which I guess
-is approximately 2.
-
-### Proper calculation as a story
+## Why there is no difference
 
 Here we have Alice and Bob:
 
@@ -234,3 +192,112 @@ Post-score          |4.543103           |4.212209
 Corrected post-score|**4.262228**       |4.212209
 
 And suddenly, both performed equally well when corrected for initial smartness.
+
+The paper does correctly mention a ceiling effect: Alice 
+her pre-corrected post-score could not be much higher.
+
+## As a tab
+
+=== "1"
+
+    Here we have Alice and Bob:
+
+    Parameter|![Alice](alice.svg)|![Bob](bob.svg)
+    ---------|-------------------|-----------------
+    Name     |Alice              |Bob
+
+=== "2"
+
+    They both did a pre-test. Alice got a grade
+    that was a little bit higher, so we assume
+    she is a little bit smarter.
+
+    Parameter|![Alice](alice.svg)|![Bob](bob.svg)
+    ---------|-------------------|-----------------
+    Name     |Alice              |Bob
+    Pre-score|3.654215           |3.428295
+    Smartness|1.065899           |1.0
+
+=== "3"
+
+    They both did a post-test. As expected, Alice got a grade
+    that was a little bit higher too.
+
+    Parameter |![Alice](alice.svg)|![Bob](bob.svg)
+    ----------|-------------------|-----------------
+    Name      |Alice              |Bob
+    Pre-score |3.654215           |3.428295
+    Smartness |1.065899           |1.0
+    Post-score|4.543103           |4.212209
+
+=== "4"
+
+    To normalize on the smartness, we correct Alice's post-score:
+    4.543103 / 1.065899 = 4.262228.
+
+    Parameter           |![Alice](alice.svg)|![Bob](bob.svg)
+    --------------------|-------------------|-----------------
+    Name                |Alice              |Bob
+    Smartness           |1.065899           |1.0
+    Pre-score           |3.654215           |3.428295
+    Post-score          |4.543103           |4.212209
+    Corrected post-score|**4.262228**       |4.212209
+
+    And suddenly, both performed equally well when corrected for initial smartness.
+
+=== "5"
+
+    The paper does correctly mention a ceiling effect: Alice 
+    her pre-corrected post-score could not be much higher.
+
+## Appendix
+
+### How did the Training Clinic calculate a 2x effect?
+
+Here is my theory, in a story.
+
+Here we have Alice and Bob:
+
+Parameter|![Alice](alice.svg)|![Bob](bob.svg)
+---------|-------------------|-----------------
+Name     |Alice              |Bob
+
+They both did a pre-test and post-test. 
+
+Parameter |![Alice](alice.svg)|![Bob](bob.svg)
+----------|-------------------|-----------------
+Name      |Alice              |Bob
+Pre-score |2.797              |2.558
+Post-score|4.31               |3.566
+
+As their pre-score is not significantly different, we use a
+mean pre-score instead:
+
+Parameter     |![Alice](alice.svg)|![Bob](bob.svg)
+--------------|-------------------|-----------------
+Name          |Alice              |Bob
+Pre-score     |2.797              |2.558
+Mean pre-score|2.665348           |2.665348
+Post-score    |4.31               |3.566
+
+We can calculate the difference between post-score and pre-score:
+
+- Alice: 4.31 - 2.665348 = 1.644652
+- Bob: 3.566 - 2.665348 = 0.900652
+
+Parameter     |![Alice](alice.svg)|![Bob](bob.svg)
+--------------|-------------------|-----------------
+Name          |Alice              |Bob
+Pre-score     |?                  |?
+Mean pre-score|2.665348           |2.665348
+Post-score    |4.31               |3.566
+Difference    |1.644652           |0.900652
+
+How much more did Alice gain: `1.644652 / 0.900652 =` 1.826068226 ~ 2x
+
+Problems:
+
+- Pre-score and post-score are incomparable. This is easy to see:
+  assume the pre-score test was too easy and everybody would get a perfect
+  (i.e. 5 out of 5) score. Then we would be comparing learning
+  reductions :monocle:
