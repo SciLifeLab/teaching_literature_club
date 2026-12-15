@@ -19,7 +19,7 @@ Talk: why I chose this paper
 
     I attended
     [a 'Training Clinic' talk about how to avoid AI problems in training](https://docs.google.com/presentation/d/1lC8aLgXzzV-PSEZBcp0HBSbJPdIfD1qDIaO5dG6Qw9g).
-    
+
     There was a slide about AI with an incredible effect size,
     a '2x learning gain'.
 
@@ -58,7 +58,7 @@ How would you praise the paper?
 
 ???- question "Answers"
 
-    - R: The paper is open access. The data is public. 
+    - R: The paper is open access. The data is public.
     - ...
     - ...
     - ...
@@ -240,7 +240,7 @@ her pre-corrected post-score could not be much higher.
 
 === "5"
 
-    The paper does correctly mention a ceiling effect: Alice 
+    The paper does correctly mention a ceiling effect: Alice
     her pre-corrected post-score could not be much higher.
 
 ## Appendix
