@@ -147,50 +147,6 @@ and irrelevant of regular learners.
 
 ## Why there is no difference
 
-Here we have Alice and Bob:
-
-Parameter|![Alice](alice.svg)|![Bob](bob.svg)
----------|-------------------|-----------------
-Name     |Alice              |Bob
-
-They both did a pre-test. Alice got a grade
-that was a little bit higher, so we assume
-she is a little bit smarter.
-
-Parameter|![Alice](alice.svg)|![Bob](bob.svg)
----------|-------------------|-----------------
-Name     |Alice              |Bob
-Pre-score|3.654215           |3.428295
-Smartness|1.065899           |1.0
-
-They both did a post-test. As expected, Alice got a grade
-that was a little bit higher too.
-
-Parameter |![Alice](alice.svg)|![Bob](bob.svg)
-----------|-------------------|-----------------
-Name      |Alice              |Bob
-Pre-score |3.654215           |3.428295
-Smartness |1.065899           |1.0
-Post-score|4.543103           |4.212209
-
-To normalize on the smartness, we correct Alice's post-score:
-4.543103 / 1.065899 = 4.262228.
-
-Parameter           |![Alice](alice.svg)|![Bob](bob.svg)
---------------------|-------------------|-----------------
-Name                |Alice              |Bob
-Smartness           |1.065899           |1.0
-Pre-score           |3.654215           |3.428295
-Post-score          |4.543103           |4.212209
-Corrected post-score|**4.262228**       |4.212209
-
-And suddenly, both performed equally well when corrected for initial smartness.
-
-The paper does correctly mention a ceiling effect: Alice
-her pre-corrected post-score could not be much higher.
-
-## As a tab
-
 === "1"
 
     Here we have Alice and Bob:
@@ -239,6 +195,12 @@ her pre-corrected post-score could not be much higher.
     And suddenly, both performed equally well when corrected for initial smartness.
 
 === "5"
+
+    The numbers used for Alice and Bob were the means of the AI and non-AI
+    group respectively,
+    **for learners that scored a 2 or higher at both tests**.
+    It is only non-AI learners that flunk their post-test with a grade
+    below 2.
 
     The paper does correctly mention a ceiling effect: Alice
     her pre-corrected post-score could not be much higher.
@@ -294,3 +256,47 @@ Problems:
   assume the pre-score test was too easy and everybody would get a perfect
   (i.e. 5 out of 5) score. Then we would be comparing learning
   reductions :monocle:
+
+## Why there is no difference, without tabs
+
+Here we have Alice and Bob:
+
+Parameter|![Alice](alice.svg)|![Bob](bob.svg)
+---------|-------------------|-----------------
+Name     |Alice              |Bob
+
+They both did a pre-test. Alice got a grade
+that was a little bit higher, so we assume
+she is a little bit smarter.
+
+Parameter|![Alice](alice.svg)|![Bob](bob.svg)
+---------|-------------------|-----------------
+Name     |Alice              |Bob
+Pre-score|3.654215           |3.428295
+Smartness|1.065899           |1.0
+
+They both did a post-test. As expected, Alice got a grade
+that was a little bit higher too.
+
+Parameter |![Alice](alice.svg)|![Bob](bob.svg)
+----------|-------------------|-----------------
+Name      |Alice              |Bob
+Pre-score |3.654215           |3.428295
+Smartness |1.065899           |1.0
+Post-score|4.543103           |4.212209
+
+To normalize on the smartness, we correct Alice's post-score:
+4.543103 / 1.065899 = 4.262228.
+
+Parameter           |![Alice](alice.svg)|![Bob](bob.svg)
+--------------------|-------------------|-----------------
+Name                |Alice              |Bob
+Smartness           |1.065899           |1.0
+Pre-score           |3.654215           |3.428295
+Post-score          |4.543103           |4.212209
+Corrected post-score|**4.262228**       |4.212209
+
+And suddenly, both performed equally well when corrected for initial smartness.
+
+The paper does correctly mention a ceiling effect: Alice
+her pre-corrected post-score could not be much higher.
