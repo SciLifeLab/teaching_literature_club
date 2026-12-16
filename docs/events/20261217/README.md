@@ -43,7 +43,7 @@ What grade on a scale from 1 (worst) to 10 (best) would you give this paper?
 
 ???- question "Answers"
 
-    - R: 5
+    - R: 7
     - ...
     - ...
 
@@ -68,7 +68,7 @@ How would you criticise the paper?
 ???- question "Answers"
 
     - R: the baseline in figure 1 is misleading. Closer inspection
-      shows the effect is weak.
+      shows the effect is still strong, so there was no need to.
     - ...
     - ...
     - ...
@@ -77,7 +77,7 @@ Do you believe that we should do what this paper advises?
 
 ???- question "Answers"
 
-    - R: We should consider experimenting with it
+    - R: Yes, I am convinced. We should consider experimenting with it
     - ...
     - ...
     - ...
@@ -87,17 +87,24 @@ How does this paper make us better teachers?
 
 ???- question "Answers"
 
-    - R: It makes us (even) more confident that we stay relevant.
+    - R: It makes us aware of this tool
     - ...
     - ...
     - ...
 
 
-## Misleading
+## Figure 1 is misleading
 
 Figure 1 is misleading:
 
 ![Figure 1](paper_figure_1.png)
+
+Instead, I will conclude that
+
+- The effect size is 11% (still big!)
+- This is only explained by non-AI learners flunking their tests
+
+## Figure 1 is misleading, because initial skill level differs
 
 Figure 1 suggests that there is no difference in initial skill
 per category (i.e. active learning versus AI)
@@ -105,47 +112,9 @@ per category (i.e. active learning versus AI)
 Plotting the initial skills per category
 shows that the AI people have a higher initial skill:
 
-![Initial skill per category](initial_skill_per_category.png)
+![Initial pre scores](pre_scores_all.svg)
 
-If we plot the skill change per category,
-we see no relevant difference anymore:
-
-![Skill change per category](skill_change_per_category.png)
-
-
-## A 50% learning increase is an oversell
-
-![Kestin et al., 2025 figure 1](kestin_et_al_2025_fig_1.svg)
-
-This may be an oversell:
-
-- The pre-test scores differ: of the learners that did both tests,
-  AI learners had a 8.8% higher pre-score
-
-![Pre-test scores differ](kestin_et_al_2025_pre_scores_took_two_tests.svg)
-
-- The post-test scores differ: only non-AI learners flunked the post-test
-  with a zero or one.
-
-![Only non-AI learners flunked the post-test](kestin_et_al_2025_post_scores_took_two_tests.svg)
-
-However, the effect becomes 1.1% when:
-
-- Selecting for (1) learners that did both test (2) did not flunk any test with
-  a 2.0 or lower
-- Correcting the post-test scores, by reducing these with the advantage
-
-
-AI post-score:
-non-AI post-score:
-AI post-score after correction: 4.543103 / 1.065899 = 4.262228
-
-![Only 1.1% increase](kestin_et_al_2025_post_scores_corrected_took_two_tests_without_flunking.svg)
-
-From this we may conclude that AI is best for learners that flunk tests
-and irrelevant of regular learners.
-
-## Why there is no difference
+## Why the difference is 11%
 
 === "1"
 
@@ -154,6 +123,73 @@ and irrelevant of regular learners.
     Parameter|![Alice](alice.svg)|![Bob](bob.svg)
     ---------|-------------------|-----------------
     Name     |Alice              |Bob
+
+    Both represent the group of learners.
+    This includes learners that only did 1 test and learners that
+    flunked neither test.
+
+    Alice uses AI, Bob does not.
+
+=== "2"
+
+    They both did a pre-test. Alice got a grade
+    that was a little bit higher, so we assume
+    she is a little bit smarter.
+
+    Parameter|![Alice](alice.svg)|![Bob](bob.svg)
+    ---------|-------------------|-----------------
+    Name     |Alice              |Bob
+    Pre-score|2.796948           |2.55795
+    Smartness|1.093433           |1.0
+
+=== "3"
+
+    They both did a post-test. As expected, Alice got a grade
+    that was a little bit higher too.
+
+    Parameter |![Alice](alice.svg)|![Bob](bob.svg)
+    ----------|-------------------|-----------------
+    Name      |Alice              |Bob
+    Pre-score |2.796948           |2.55795
+    Smartness |1.093433           |1.0
+    Post-score|4.310446           |3.565613
+
+=== "4"
+
+    To normalize on the smartness, we correct Alice's post-score:
+    4.543103 / 1.065899 = 4.262228.
+
+    Parameter           |![Alice](alice.svg)|![Bob](bob.svg)
+    --------------------|-------------------|-----------------
+    Name                |Alice              |Bob
+    Pre-score           |2.796948           |2.55795
+    Smartness           |1.093433           |1.0
+    Post-score          |4.310446           |3.565613
+    Corrected post-score|**3.94212**        |3.565613
+
+    Corrected for smartness, Alice performed
+    `(3.94212 - 3.565613) / 3.565613 =` 10.5593905% better.
+
+=== "5"
+
+    ![Corrected post scores](post_scores_corrected.svg)
+
+    The paper does correctly mention a ceiling effect: Alice
+    her pre-corrected post-score could not be much higher.
+
+## Why there is no difference for non-flunking
+
+=== "1"
+
+    Here we have Alice and Bob:
+
+    Parameter|![Alice](alice.svg)|![Bob](bob.svg)
+    ---------|-------------------|-----------------
+    Name     |Alice              |Bob
+
+    Both represent the group of learners that
+    **scored a 2 or higher at both tests**.
+    Alice uses AI, Bob does not.
 
 === "2"
 
@@ -196,14 +232,10 @@ and irrelevant of regular learners.
 
 === "5"
 
-    The numbers used for Alice and Bob were the means of the AI and non-AI
-    group respectively,
-    **for learners that scored a 2 or higher at both tests**.
-    It is only non-AI learners that flunk their post-test with a grade
-    below 2.
-
     The paper does correctly mention a ceiling effect: Alice
     her pre-corrected post-score could not be much higher.
+
+    ![Corrected scores](post_scores_corrected_took_two_tests_without_flunking.svg)
 
 ## Appendix
 
@@ -256,47 +288,3 @@ Problems:
   assume the pre-score test was too easy and everybody would get a perfect
   (i.e. 5 out of 5) score. Then we would be comparing learning
   reductions :monocle:
-
-## Why there is no difference, without tabs
-
-Here we have Alice and Bob:
-
-Parameter|![Alice](alice.svg)|![Bob](bob.svg)
----------|-------------------|-----------------
-Name     |Alice              |Bob
-
-They both did a pre-test. Alice got a grade
-that was a little bit higher, so we assume
-she is a little bit smarter.
-
-Parameter|![Alice](alice.svg)|![Bob](bob.svg)
----------|-------------------|-----------------
-Name     |Alice              |Bob
-Pre-score|3.654215           |3.428295
-Smartness|1.065899           |1.0
-
-They both did a post-test. As expected, Alice got a grade
-that was a little bit higher too.
-
-Parameter |![Alice](alice.svg)|![Bob](bob.svg)
-----------|-------------------|-----------------
-Name      |Alice              |Bob
-Pre-score |3.654215           |3.428295
-Smartness |1.065899           |1.0
-Post-score|4.543103           |4.212209
-
-To normalize on the smartness, we correct Alice's post-score:
-4.543103 / 1.065899 = 4.262228.
-
-Parameter           |![Alice](alice.svg)|![Bob](bob.svg)
---------------------|-------------------|-----------------
-Name                |Alice              |Bob
-Smartness           |1.065899           |1.0
-Pre-score           |3.654215           |3.428295
-Post-score          |4.543103           |4.212209
-Corrected post-score|**4.262228**       |4.212209
-
-And suddenly, both performed equally well when corrected for initial smartness.
-
-The paper does correctly mention a ceiling effect: Alice
-her pre-corrected post-score could not be much higher.

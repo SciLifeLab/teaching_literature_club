@@ -1,0 +1,20 @@
+Dear Dr. Baillifard (cc Dr. Gabella),
+
+I read your article "Effective learning with a personal AI tutor: A case study" (Education and Information Technologies, 2025, https://doi.org/10.1007/s10639-024-12888-5) with great interest.
+
+To understand your method better, I would like to reproduce the analyses myself. Would you be willing to share the pseudonymized data behind them? I am especially interested in, per student:
+
+- the number of answers given in the AI tutor app
+- the grasp predicted by the neural-network model
+- the exam grades and percentiles in the main and the parallel course
+
+If available, the analysis scripts would also be very helpful.
+
+I will use the data only to understand and reproduce your method, will not try to re-identify anyone, and will not share the data further. I am happy to sign a data use agreement if needed. If I publish anything based on it, I will of course cite your work.
+
+Thank you for your time and for this interesting study.
+
+Kind regards,
+Richèl Bilderbeek
+Uppsala University
+richel.bilderbeek@icm.uu.se
