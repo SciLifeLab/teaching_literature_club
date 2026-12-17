@@ -435,7 +435,7 @@ Problems:
 
 ## References
 
-<!-- markdownlint-disable MD013 --><!-- Make references easily copy-pastable, hence will break 80 characters per line -->
+<!-- markdownlint-disable MD013 --><!-- Make references easily copy-pasteable, hence will break 80 characters per line -->
 
 - `[Bastani et al., 2025]` Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122-e2422633122. <https://doi.org/10.1073/pnas.2422633122>
 - `[Kestin et al., 2025]` Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15, 17458-17458. <https://doi.org/10.1038/s41598-025-97652-6>
