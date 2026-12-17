@@ -66,7 +66,7 @@ How would you summarize this paper in one line?
 
 ???- question "Answers"
 
-    - R: AI tutors have an effect
+    - R: AI tutors with a good prompt have a positive effect
 
 How would you praise the paper?
 
@@ -84,7 +84,7 @@ How would you criticise the paper?
     - R: the baseline in figure 1 is misleading. Closer inspection
       shows the effect is still strong, so there was no need to.
       The data hides the effect of which class is attended:
-      why would they do that?
+      why would they do that? I have emailed the author
     - ...
     - ...
     - ...
@@ -103,32 +103,35 @@ How does this paper make us better teachers?
 
 ???- question "Answers"
 
-    - R: It makes us aware of this tool
+    - R: It makes us aware of this tool and allows us to consider using it
     - ...
     - ...
     - ...
 
 
-## Notes
+## The paper
 
-- RCT: randomized controlled trial 
+=== "Study design"
 
-Test design:
+    ![Study design](study_design.png)
 
-- Randomly assign groups
+    Should cancel out initial skill
 
-![Study design](study_design.png)
+=== "The AI tutor"
 
-Should cancel out initial skill
+    ![TeachGPT](teach_gpt.png)
 
-![TeachGPT](teach_gpt.png)
+=== "Figure 1"
 
-![Figure 1](kestin_et_al_2025_fig_1.svg)
+    ![Figure 1](kestin_et_al_2025_fig_1.svg)
 
-![Figure 2](kestin_et_al_2025_fig_2.svg)
+=== "Figure 2"
 
-![Figure 3](kestin_et_al_2025_fig_3.svg)
+    ![Figure 2](kestin_et_al_2025_fig_2.svg)
 
+=== "Figure 3"
+
+    ![Figure 3](kestin_et_al_2025_fig_3.svg)
 
 ???- quote "Statement about best practices that foster students' learning"
 
