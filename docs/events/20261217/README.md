@@ -54,7 +54,10 @@ What grade on a scale from 1 (worst) to 10 (best) would you give this paper?
 
 ???- question "Answers"
 
-    - R: 6
+    - R: 6, but it has changed from/to 5 and 7 too.
+
+    ![My grade in time](my_grade.svg)
+
     - ...
     - ...
 
