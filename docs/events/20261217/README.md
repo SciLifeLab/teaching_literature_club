@@ -65,49 +65,43 @@ What grade on a scale from 1 (worst) to 10 (best) would you give this paper?
 
 ???- question "Answers"
 
-    - R: 6, but it has changed from/to 5 and 7 too.
-
-    ![My grade in time](my_grade.svg)
-
-    - ...
-    - ...
-
+    - R: 7, it has changed from/to 5-7-6-7-8-7.
+    - 6.5
 
 How would you summarize this paper in one line?
 
 ???- question "Answers"
 
     - R: AI tutors with a good prompt have a positive effect
+    - A comparison between how much students can learn when using an AI tutor versus professor
 
 How would you praise the paper?
 
 ???- question "Answers"
 
     - R: The paper is open access. The data is public.
-    - ...
-    - ...
-    - ...
+    - It is relevant to find out how to use these tools
+    - Design well done
 
 How would you criticise the paper?
 
 ???- question "Answers"
 
-    - R: the baseline in figure 1 is misleading. Closer inspection
-      shows the effect is still strong, so there was no need to.
-      The data hides the effect of which class is attended:
-      why would they do that? I have emailed the author
-    - ...
-    - ...
-    - ...
+    - R: 
+      - the code to run the calculations are not shared.
+      - the baseline in figure 1 is misleading. Closer inspection
+        shows the effect is still strong, so there was no need to.
+      - The data hides the effect of which class is attended:
+        why would they do that? I have emailed the author
+    - Column for treatment is missing
+    - Figure 1 is confusing, their statement is misleading
 
 Do you believe that we should do what this paper advises?
 
 ???- question "Answers"
 
     - R: Yes, I am convinced. We should consider experimenting with it
-    - ...
-    - ...
-    - ...
+    - Yes, we should try it out
 
 
 How does this paper make us better teachers?
@@ -115,9 +109,7 @@ How does this paper make us better teachers?
 ???- question "Answers"
 
     - R: It makes us aware of this tool and allows us to consider using it
-    - ...
-    - ...
-    - ...
+    - We should consider using this tool
 
 
 ## The paper
