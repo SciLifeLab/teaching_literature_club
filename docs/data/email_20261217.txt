@@ -1,0 +1,23 @@
+Dear Dr. Kestin,
+
+
+In a literature club, we are discussing your paper "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting" (Scientific Reports, 2025, doi:10.1038/s41598-025-97652-6) with great interest. I'd like to start using AI tutors more in my own teaching, mostly being convinced by your (quite convincing!) paper, and I want to make sure there are no caveats that I missed before I do.
+
+
+First, thank you for sharing your data in the HarvardAItutor/Study-Data-v4 repository. Many authors don't, and it makes a real difference!
+
+
+The data file has 316 rows: one per student per topic, where each student is present twice, as there are two topics. However, it has no column saying which of the two topics (or which week) each pre- and post-test score belongs to. Without it, I can't separate the effect of the teaching condition from the effect of the topic, or check whether the AI tutor's advantage is the same for both topics.
+
+
+This matters because the effect of AI tutoring can differ a lot between topics. For example, the data of Bastani et al. (2025) show a difference for one topic and none for the other, although the paper itself does not report this (I have attached an image, so you can see why I care so much for yourself):
+
+Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122. https://doi.org/10.1073/pnas.2422633122
+
+Could you share an extra column for each row that gives the topic? Or the raw data (so I sort it out myself)? I'd be grateful for that! I will cite your paper and the dataset in any work that uses them, and I'm happy to share my analysis with you.
+
+
+Kind regards,
+Richèl Bilderbeek
+Uppsala University (i.e. Sweden)
+richel.bilderbeek@icm.uu.se
