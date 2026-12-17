@@ -17,6 +17,17 @@ tags:
 
 ## Discussion
 
+Talk: Goal of this meeting
+
+???- question "Goal of this meeting"
+
+    To read and discuss literature on teaching in an informal way.
+
+    Subgoals:
+
+    - To hear everyone's opinion
+    - To get everyone to speak equally
+
 Talk: why I chose this paper
 
 ???- question "Answers"
