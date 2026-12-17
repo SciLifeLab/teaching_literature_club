@@ -118,6 +118,51 @@ Should cancel out initial skill
 
 ![TeachGPT](teach_gpt.png)
 
+![Figure 1](kestin_et_al_2025_fig_1.svg)
+
+![Figure 2](kestin_et_al_2025_fig_2.svg)
+
+![Figure 3](kestin_et_al_2025_fig_3.svg)
+
+
+???- quote "Statement about best practices that foster students' learning"
+
+    Although passive lectures are among the least effective modes of instruction,
+    they remain in wide use in science, technology, engineering,
+    and mathematics (STEM) courses. 
+
+    Passive lectures have several long-known issues:
+
+    - 1. They move too quickly for some students and too slowly for others
+      because the teacher controls the pace of instruction
+    - 2. Students do not receive personalized feedback to their questions
+      as they arise
+    - 3. They fail to maintain consistent student engagement
+
+???- quote "Statement about best practices that foster students' learning"
+
+    Key practices include
+ 
+    - (i) facilitating active learning
+    - (ii) managing cognitive load
+    - (iii) promoting a growth mindset
+    - (iv) scaffolding content
+    - (v) ensuring accuracy of information and feedback
+    - (vi) delivering such feedback and information in a targeted and timely fashion
+    - (vii) allowing for self-pacing
+
+???- quote "Statement about AI tutors replacing teachers"
+
+    An AI tutor should not replace in-person teaching
+
+???- quote "Statement about preparation"
+
+    The most significant time commitment involved in preparing the AI-supported
+    lessons was the development of an AI tutor platform software
+    that took pedagogical best practices into consideration
+    (e.g., structured around individual questions embedded in individual
+    assignments), which took several months.
+
 ???- info "AI prompt"
 
     ```text
