@@ -133,9 +133,21 @@ How does this paper make us better teachers?
 
     ![Figure 3](kestin_et_al_2025_fig_3.svg)
 
+=== "My criticism"
+
+    - [Figure 1 is misleading, because initial skill level differs](#figure-1-is-misleading-because-initial-skill-level-differs)
+
+    - [Figure 1 is misleading, because the skill gain is 'only' 11%](#why-the-difference-is-11)
+
+    - [No difference for learners that score a 2 or higher on both tests](#why-there-is-no-difference-for-non-flunking)
+
+
+
+
 ???- quote "Statement about best practices that foster students' learning"
 
-    Although passive lectures are among the least effective modes of instruction,
+    Although passive lectures are among the least effective modes
+    of instruction,
     they remain in wide use in science, technology, engineering,
     and mathematics (STEM) courses. 
 
@@ -156,7 +168,8 @@ How does this paper make us better teachers?
     - (iii) promoting a growth mindset
     - (iv) scaffolding content
     - (v) ensuring accuracy of information and feedback
-    - (vi) delivering such feedback and information in a targeted and timely fashion
+    - (vi) delivering such feedback and information
+      in a targeted and timely fashion
     - (vii) allowing for self-pacing
 
 ???- quote "Statement about AI tutors replacing teachers"
@@ -172,6 +185,8 @@ How does this paper make us better teachers?
     assignments), which took several months.
 
 ???- info "AI prompt"
+
+    <!-- markdownlint-disable MD013 --><!-- Use verbatim code, hence will break 80 characters per line -->
 
     ```text
     Assignment persona:
@@ -192,6 +207,8 @@ How does this paper make us better teachers?
     $$v_{model} = \frac{l_{real}}{l_{model}} v_{real} = \frac{1}{100} v_{real}$$
     So, the model of the vorticella must move 100 times slower than the real vorticella to get the same Reynolds number and achieve Dynamic Similarity.
     ```
+
+    <!-- markdownlint-enable MD013 -->
 
 ## Figure 1 is misleading
 
@@ -361,13 +378,11 @@ However, which topic a learner takes, is not stored.
 
 Another study shows us why this is important `[Bastani et al., 2025]`:
 
-![Bastani et al., 2025, grades per class](obastani_et_al_2025_grades.svg)
+![Bastani et al., 2025, grades per class](bastani_et_al_2025_grades.svg)
 
 ## Appendix
 
-### How did the Training Clinic calculate a 2x effect?
-
-Here is my theory, in a story.
+## How did the paper calculate a 2x effect?
 
 Here we have Alice and Bob:
 
@@ -382,6 +397,8 @@ Parameter |![Alice](alice.svg)|![Bob](bob.svg)
 Name      |Alice              |Bob
 Pre-score |2.797              |2.558
 Post-score|4.31               |3.566
+
+:warning: here I use the mean, instead of the median. :warning:
 
 As their pre-score is not significantly different, we use a
 mean pre-score instead:
@@ -418,6 +435,9 @@ Problems:
 
 ## References
 
-- `[Bastani et al., 2025]` Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122-e2422633122. https://doi.org/10.1073/pnas.2422633122
-- `[Kestin et al., 2025]` Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15, 17458-17458. https://doi.org/10.1038/s41598-025-97652-6
+<!-- markdownlint-disable MD013 --><!-- Make references easily copy-pastable, hence will break 80 characters per line -->
 
+- `[Bastani et al., 2025]` Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122-e2422633122. <https://doi.org/10.1073/pnas.2422633122>
+- `[Kestin et al., 2025]` Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15, 17458-17458. <https://doi.org/10.1038/s41598-025-97652-6>
+
+<!-- markdownlint-enable MD013 -->
