@@ -54,7 +54,7 @@ What grade on a scale from 1 (worst) to 10 (best) would you give this paper?
 
 ???- question "Answers"
 
-    - R: 7
+    - R: 6
     - ...
     - ...
 
@@ -80,6 +80,8 @@ How would you criticise the paper?
 
     - R: the baseline in figure 1 is misleading. Closer inspection
       shows the effect is still strong, so there was no need to.
+      The data hides the effect of which class is attended:
+      why would they do that?
     - ...
     - ...
     - ...
@@ -331,6 +333,30 @@ shows that the AI people have a higher initial skill:
 
     ![Corrected scores](post_scores_corrected_took_two_tests_without_flunking.svg)
 
+## Why hiding which class was attended is a problem
+
+These are the columns of the data:
+
+Parameter              |Description
+-----------------------|------------------------
+`rid`                  |learner ID
+`lect_AI`              |Used AI yes/no
+`post_score`           |Post-score
+`pre_score`            |Pre-score
+`engaged_score`        |Engaged score
+`enjoyed_score`        |Enjoyed score
+`effort_learn_score`   |Effort-to-learn score
+`feel_difficult_score` |Feeling-difficult score
+`new_total_total_time2`|Time spent with AI tutor
+
+Each learner is present twice, due to the crossover design.
+
+However, which topic a learner takes, is not stored.
+
+Another study shows us why this is important `[Bastani et al., 2025]`:
+
+![Bastani et al., 2025, grades per class](obastani_et_al_2025_grades.svg)
+
 ## Appendix
 
 ### How did the Training Clinic calculate a 2x effect?
@@ -382,3 +408,10 @@ Problems:
   assume the pre-score test was too easy and everybody would get a perfect
   (i.e. 5 out of 5) score. Then we would be comparing learning
   reductions :monocle:
+
+
+## References
+
+- `[Bastani et al., 2025]` Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122-e2422633122. https://doi.org/10.1073/pnas.2422633122
+- `[Kestin et al., 2025]` Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15, 17458-17458. https://doi.org/10.1038/s41598-025-97652-6
+
