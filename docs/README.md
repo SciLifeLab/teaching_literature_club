@@ -34,8 +34,8 @@ and discusses it in an informal way.
 
 Date                             | Person                  | Description
 ---------------------------------| ------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-2027-01-28                       | Viola Renne             | ?Bruns, André Kalmendal, et al. "A comprehensive quality assessment of John Hattie’s Visible Learning." Educational Research Review (2026): 100865.
-2027-02-25 `[3]`                 | ?Richèl Bilderbeek `[2]`| ?Filgona, Jacob, et al. "Motivation in learning." Asian Journal of Education and social studies 10.4 (2020): 16-37.
+2027-01-28 `[3]`                 | ?Richèl Bilderbeek `[2]`| ?Filgona, Jacob, et al. "Motivation in learning." Asian Journal of Education and social studies 10.4 (2020): 16-37.
+2027-02-25                       | Viola Renne             | ?Bruns, André Kalmendal, et al. "A comprehensive quality assessment of John Hattie’s Visible Learning." Educational Research Review (2026): 100865.
 2027-03-25                       | TBA                     | TBA
 2027-04-29                       | TBA                     | TBA
 2027-05-27                       | TBA                     | TBA
