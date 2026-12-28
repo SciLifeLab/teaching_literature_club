@@ -1,15 +1,15 @@
 ---
 tags:
   - notes
-  - 2025-05-25
+  - 2025-05-27
   - Elin
   - Andrés Garzón
   - Andres Garzon
 ---
 
-# 2025-05-25
+# 2025-05-27
 
-- Date: 2025-05-25
+- Date: 2025-05-27
 - Lead discussion: Elin Kronander
 - Paper: Andrés Garzón et al.
   E-learning strategies from a bioinformatics postgraduate programme
