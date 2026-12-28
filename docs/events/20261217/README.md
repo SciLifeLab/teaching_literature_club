@@ -73,7 +73,8 @@ How would you summarize this paper in one line?
 ???- question "Answers"
 
     - R: AI tutors with a good prompt have a positive effect
-    - A comparison between how much students can learn when using an AI tutor versus professor
+    - A comparison between how much students can learn
+      when using an AI tutor versus professor
 
 How would you praise the paper?
 
@@ -87,12 +88,12 @@ How would you criticise the paper?
 
 ???- question "Answers"
 
-    - R: 
-      - the code to run the calculations are not shared.
-      - the baseline in figure 1 is misleading. Closer inspection
-        shows the effect is still strong, so there was no need to.
-      - The data hides the effect of which class is attended:
-        why would they do that? I have emailed the author
+    - R:
+        - the code to run the calculations are not shared.
+        - the baseline in figure 1 is misleading. Closer inspection
+          shows the effect is still strong, so there was no need to.
+        - The data hides the effect of which class is attended:
+          why would they do that? I have emailed the author
     - Column for treatment is missing
     - Figure 1 is confusing, their statement is misleading
 
